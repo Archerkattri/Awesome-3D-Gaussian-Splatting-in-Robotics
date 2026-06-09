@@ -375,3 +375,8 @@
 [[Paper](https://arxiv.org/abs/2403.20309)] [[Code](https://github.com/NVlabs/InstantSplat)] [[Project Page](https://instantsplat.github.io/)]
 
 
+
+## Tools & Libraries
+
+* **splatreg**: SE(3)/Sim(3) registration for Gaussian splats — splat-to-splat alignment & merge, object 6-DoF pose (ADD/ADD-S), camera localization in a splat, and multi-splat pose-graph bundle registration. Pure PyTorch, `pip install splatreg`.
+[[Code](https://github.com/Archerkattri/splatreg)] [[Docs](https://archerkattri.github.io/splatreg/)]
